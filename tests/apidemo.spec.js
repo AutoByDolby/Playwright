@@ -1,6 +1,6 @@
 const {test,expect} = require("@playwright/test");
 
-test("Get request - fetch users",async({request})=>{
+test("@api Get request - fetch users",async({request})=>{
     const response = await request.get("https://jsonplaceholder.typicode.com/users")
     expect(response.ok()).toBeTruthy()
     const body = await response.json()
@@ -10,7 +10,7 @@ test("Get request - fetch users",async({request})=>{
 
 })
 
-test("POST request - create user",async({request})=>{
+test("@api POST request - create user",async({request})=>{
     const response = await request.post("https://jsonplaceholder.typicode.com/users",{
         data:{
             "name":"Dolby",
